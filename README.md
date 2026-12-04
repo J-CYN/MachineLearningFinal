@@ -64,6 +64,6 @@ MachineLearningFinal/
 
 | Rashi Adhikari (Student 1) | L2-Regularized Logistic Regression and Linear SVM | Descriptive analysis and README |
 
-| [Student 2] | Bagging and Boosting | Final reporting-set evaluation |
+| Izra(Jamal) Abudiab (Student 2) | Bagging and Boosting | Final reporting-set evaluation |
 
 | [Student 3] | Neural Network (PyTorch) | Final report |
