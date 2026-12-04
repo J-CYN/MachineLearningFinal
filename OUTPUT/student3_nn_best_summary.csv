@@ -1,0 +1,2 @@
+Model,Best Hyperparameters,CV Accuracy,CV Balanced Accuracy,CV Macro F1,CV Prediabetes Recall
+Neural Network (PyTorch MLP),"hidden=(128, 64), dropout=0.1, class_weight=sqrt, Adam lr=0.001, wd=1e-4, batch=1024, early stopping (patience 6)",0.818,0.4697,0.4526,0.0005

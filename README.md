@@ -45,6 +45,9 @@ MachineLearningFinal/
 │   ├── student3.ipynb
 │   └── final_evaluation.ipynb
 ├── OUTPUT/
+│   ├── student3_nn_cv_results.csv
+│   ├── student3_nn_best_summary.csv
+│   └── student3_nn_*.png (figures)
 └── final_report.pdf
 ```
 
@@ -61,9 +64,7 @@ MachineLearningFinal/
 ## 3. Group Member Responsibilities
 
 | Group Member | Assigned Models | Group Responsibilities |
-
-| Rashi Adhikari (Student 1) | L2-Regularized Logistic Regression and Linear SVM | Descriptive analysis and README |
-
-| Izra(Jamal) Abudiab (Student 2) | Bagging and Boosting | Final reporting-set evaluation |
-
-| [Student 3] | Neural Network (PyTorch) | Final report |
+|---|---|---|
+| Rashi Adhikari (Student 1) | L2-Regularized Logistic Regression and Linear SVM (`NOTEBOOKS/student1.ipynb`) | Descriptive analysis and README |
+| Izra (Jamal) Abudiab (Student 2) | Bagging and Boosting (`NOTEBOOKS/student2.ipynb`) | Final reporting-set evaluation |
+| Mustafa Ali (Student 3) | Neural Network implemented in PyTorch (`NOTEBOOKS/student3.ipynb`) | Final report |
